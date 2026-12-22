@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Mumbai Local Buddy</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🚆 Mumbai Local Buddy</h1>
+    <p>Your daily Mumbai commute, simplified.</p>
+  </header>
+
+  <main>
+    <section class="planner">
+
+      <h2>Plan Your Journey</h2>
+
+      <label for="from">Starting Station</label>
+
+      <select id="from">
+        <option value="">Select Station</option>
+        <option value="Kurla">Kurla</option>
+        <option value="Dadar">Dadar</option>
+        <option value="Andheri">Andheri</option>
+      </select>
+
+      <label for="to">Destination Station</label>
+
+      <select id="to">
+        <option value="">Select Station</option>
+        <option value="Kurla">Kurla</option>
+        <option value="Dadar">Dadar</option>
+        <option value="Andheri">Andheri</option>
+      </select>
+
+      <button onclick="findRoute()">
+        Find Route
+      </button>
+
+      <div id="result" aria-live="polite"></div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for Mumbaikars ❤️</p>
+    <p>Routes are illustrative. Not live railway information.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
